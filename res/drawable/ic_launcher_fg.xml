@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A wine glass, half full of red wine, with a gold star. Inside the adaptive-icon safe zone (circle of 66 in 108). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M38.5,46 L69.5,46 C68.5,56 62.5,62 54,62 C45.5,62 39.5,56 38.5,46 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="46" android:endX="54" android:endY="62"
+                android:startColor="#D9354F" android:endColor="#7A1024" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#00000000" android:strokeColor="#FFF8F0" android:strokeWidth="3.2"
+        android:strokeLineJoin="round" android:strokeLineCap="round"
+        android:pathData="M37,32 L71,32 C72,52 65,65 54,65 C43,65 36,52 37,32 Z M54,65 L54,80 M43,81 L65,81" />
+    <path android:fillColor="#E9B949"
+        android:pathData="M74,24 L75.9,29.1 L81,31 L75.9,32.9 L74,38 L72.1,32.9 L67,31 L72.1,29.1 Z" />
+</vector>

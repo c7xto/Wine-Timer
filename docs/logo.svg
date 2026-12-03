@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A0E1C"/><stop offset="1" stop-color="#12040A"/></linearGradient>
+    <linearGradient id="wine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9354F"/><stop offset="1" stop-color="#7A1024"/></linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  <path fill="url(#wine)" d="M38.5,46 L69.5,46 C68.5,56 62.5,62 54,62 C45.5,62 39.5,56 38.5,46 Z"/>
+  <path fill="none" stroke="#FFF8F0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M37,32 L71,32 C72,52 65,65 54,65 C43,65 36,52 37,32 Z M54,65 L54,80 M43,81 L65,81"/>
+  <path fill="#E9B949" d="M74,24 L75.9,29.1 L81,31 L75.9,32.9 L74,38 L72.1,32.9 L67,31 L72.1,29.1 Z"/>
+</svg>
